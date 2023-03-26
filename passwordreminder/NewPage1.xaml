@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<toolkit:Popup xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+               CanBeDismissedByTappingOutsideOfPopup ="False"
+               VerticalOptions="Center"
+               x:Name="Popup_widget"
+             x:Class="passwordreminder.PopupPage"
+               
+             >
+
+    <ScrollView >
+    <VerticalStackLayout
+        BackgroundColor="White"
+        
+              
+        >
+        <StackLayout
+            Orientation="Vertical"
+            
+            >
+            <Label
+                Text="Usuario"
+                Margin="10,5,10,5"
+                TextColor="Black"
+                />
+
+            <Entry 
+                x:Name="usuario"
+                Margin="10,5,10,5"
+                TextColor="Black"
+                />
+            <StackLayout
+                Orientation="Horizontal">
+                <Label
+                    Text="¿Generar Contraseña?:"
+                    Margin="10,5,10,5"
+                    TextColor="Black"
+                    />
+                <CheckBox
+                    x:Name="Create"
+                    CheckedChanged="Create_CheckedChanged"
+                    />
+
+
+            </StackLayout>
+            <Label
+                Text="Contraseña"
+                Margin="10,5,10,5"
+                TextColor="Black"
+                />
+
+            <Entry
+                x:Name="password"
+                Margin="10,5,10,5"
+                TextColor="Black"
+                MaxLength="100"
+                />
+
+            <Label
+                Text="URL"
+                Margin="10,5,10,5"
+                TextColor="Black"
+                IsEnabled="False"
+                />
+
+            <Entry
+                x:Name="url"
+                Margin="10,5,10,5"
+                />
+        </StackLayout>
+        <StackLayout
+            Orientation="Horizontal"
+            HorizontalOptions="FillAndExpand"
+            >
+            <Button
+                Text="Aceptar"
+                Clicked="OK_Clicked"
+                HorizontalOptions="FillAndExpand"
+                BackgroundColor="#0000FF"
+                TextColor="#FFFFFF"
+                Margin="10,15,10,15"
+                >
+                
+                
+            </Button>
+            <Button
+                Text="Cancelar"
+                Clicked="Cancel_Clicked"
+                HorizontalOptions="FillAndExpand"
+                BackgroundColor="#FF0000"
+                TextColor="#FFFFFF"
+                Margin="10,15,10,15"
+                >
+
+            </Button>
+        </StackLayout>
+    </VerticalStackLayout>
+    </ScrollView>
+</toolkit:Popup>
