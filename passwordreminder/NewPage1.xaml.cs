@@ -11,7 +11,7 @@ public partial class PopupPage : Popup
     private password_gui prev = null;
 
     public PopupPage(double [] size_app)
-	{
+	{ /*Constructor para ingresar datos de una contraseña*/
         
 
         InitializeComponent();
@@ -25,7 +25,7 @@ public partial class PopupPage : Popup
     }
 
     public PopupPage(password_gui started, double [] size_app)
-    {
+    {/* Constructor para una contraseña con datos previos */
         this.prev = started;
         InitializeComponent();
         original_Colors(this.usuario);
@@ -56,24 +56,24 @@ public partial class PopupPage : Popup
 
 
     private void Cancel_Clicked(object sender, EventArgs e)
-    {
+    {/* Cerrar  */
 		Close(edit_create);
     }
 
     private void original_Colors(Entry field) 
-    {
+    {//Cambiar colores de la interfaz si estan debidamente requisitados
         field.BackgroundColor = Color.FromRgb(174, 248, 255);
         field.TextColor = Color.FromRgb(0, 0, 0);
     }
 
     private void altered_Colors(Entry field)
-    {
+    {//Cambiar colores de la interfaz si no estan debidamente requisitados
         field.BackgroundColor = Color.FromRgb(255, 0, 0);
         field.TextColor = Color.FromRgb(255, 255, 255);
     }
 
     private void OK_Clicked(object sender, EventArgs e)
-    {
+    {//Comprueba si los datos estan correctos y regresa la contraseña como un objeto
         string usuario = this.usuario.Text;
         string password = this.password.Text;
         string url = this.url.Text;
@@ -126,7 +126,7 @@ public partial class PopupPage : Popup
     }
 
     private string gen_password()
-    {
+    {//Funcion para generar una contraseña
         const string caracteres = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnpqrstuvwxyz123456789";
         DateTime now = DateTime.Now;
 
@@ -145,7 +145,7 @@ public partial class PopupPage : Popup
     }
 
     private bool is_Complete()
-    {
+    {//Comprueba que los campos esten correctamente llenados
         bool red_Flag = false;
 
         string usuario = this.usuario.Text;
@@ -180,7 +180,7 @@ public partial class PopupPage : Popup
     }
 
     private void Create_CheckedChanged(object sender, CheckedChangedEventArgs e)
-    {
+    {//Cambia el estatus si la contraseña se genera o se ingresa manualmente
         password.Text = "";
         if (Create.IsChecked)
         {

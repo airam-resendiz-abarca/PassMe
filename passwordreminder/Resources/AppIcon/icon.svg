@@ -9,6 +9,9 @@
    id="svg5"
    inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
    sodipodi:docname="icon.svg"
+   inkscape:export-filename="icon.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -25,14 +28,14 @@
      inkscape:document-units="mm"
      showgrid="false"
      inkscape:zoom="1.4912879"
-     inkscape:cx="348.6919"
+     inkscape:cx="348.02133"
      inkscape:cy="256.15443"
      inkscape:window-width="1920"
      inkscape:window-height="1017"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" />
+     inkscape:current-layer="layer2" />
   <defs
      id="defs2">
     <inkscape:path-effect
@@ -87,62 +90,77 @@
        autoreverse="true" />
   </defs>
   <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Fondo">
+    <rect
+       style="fill:#06a0d4;fill-opacity:1;stroke:#3f3dff;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="rect618"
+       width="120.99999"
+       height="120.64516"
+       x="-0.17741841"
+       y="0.35483736"
+       inkscape:export-filename="foreground.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+  </g>
+  <g
      inkscape:label="Capa 1"
      inkscape:groupmode="layer"
      id="layer1">
     <path
-       style="fill:#000000;fill-opacity:0;stroke:#606351;stroke-width:15.5777;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#bdfd11;fill-opacity:0;stroke:#ffe159;stroke-width:11.088;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path4155"
        sodipodi:type="arc"
-       sodipodi:cx="60.192299"
-       sodipodi:cy="40.063164"
-       sodipodi:rx="28.260578"
-       sodipodi:ry="29.438103"
+       sodipodi:cx="60.048988"
+       sodipodi:cy="45.30188"
+       sodipodi:rx="20.115713"
+       sodipodi:ry="20.953869"
        sodipodi:start="3.1415927"
        sodipodi:end="0"
        sodipodi:arc-type="arc"
-       d="M 31.931721,40.063164 A 28.260578,29.438103 0 0 1 60.192299,10.625061 28.260578,29.438103 0 0 1 88.452877,40.063164"
+       d="M 39.933275,45.30188 A 20.115713,20.953869 0 0 1 60.048988,24.348011 20.115713,20.953869 0 0 1 80.164701,45.30188"
        sodipodi:open="true"
        inkscape:export-filename="icon.png"
        inkscape:export-xdpi="96"
        inkscape:export-ydpi="96" />
     <rect
-       style="fill:#808080;stroke-width:0.0623106"
+       style="fill:#8080ae;stroke-width:0.0443523;fill-opacity:1"
        id="rect61"
-       width="81.308174"
-       height="81.308174"
-       x="19.301849"
-       y="37.260723" />
+       width="57.874683"
+       height="57.874683"
+       x="30.943405"
+       y="43.307117" />
     <path
-       style="fill:#ffffff;fill-opacity:1;stroke-width:0.0623106"
-       d="M 100.13731,37.497084 19.065487,118.09618 100.37367,117.85982 V 36.551641 Z"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:0.0443523"
+       d="M 88.481613,43.475359 30.775164,100.84532 88.649852,100.67708 V 42.802398 Z"
        id="path327" />
     <path
        inkscape:original-d="M 0,0"
        inkscape:path-effect="#path-effect3549"
-       d="M 91.330824,489.77409 267.97066,314.13788 432.56686,490.77771 Z"
+       d="M 87.097256,494.96382 268.12008,301.43717 436.80043,496.06967 Z"
        id="path3551"
        style="fill:#ffffff"
        class="UnoptimicedTransforms"
-       transform="matrix(0.23550482,0,0,0.23550482,-1.9706394,2.0429379)" />
+       transform="matrix(0.16763095,0,0,0.16763095,15.801773,18.239305)" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
+       style="fill:#004eac;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.264583"
        d="M 91.330824,489.77409 267.97066,314.13788 432.56686,490.77771 Z"
        id="path3545"
        inkscape:path-effect="#path-effect3547"
        inkscape:original-d="M 91.330824,489.77409 267.97066,314.13788 432.56686,490.77771 Z"
        inkscape:linked-fill="path3551"
        class="UnoptimicedTransforms"
-       transform="matrix(0.23550482,0,0,0.23550482,-1.9706394,2.0429379)" />
+       transform="matrix(0.1717904,0,0,0.18470597,14.71221,10.746362)" />
     <circle
-       style="fill:#212135;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path12529"
-       cx="60.428658"
-       cy="68.933098"
-       r="15.307814" />
+       cx="60.217228"
+       cy="65.851326"
+       r="10.896012" />
     <path
        sodipodi:type="star"
-       style="fill:#212139;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path14611"
        inkscape:flatsided="true"
        sodipodi:sides="3"
@@ -155,8 +173,8 @@
        inkscape:rounded="0"
        inkscape:randomized="0"
        d="m 81.294473,312.63245 71.134587,-125.37494 73.0106,124.29183 z"
-       inkscape:transform-center-x="-0.46315711"
-       inkscape:transform-center-y="-6.0831503"
-       transform="matrix(0.21239438,0,0,0.23550482,27.798707,25.088132)" />
+       inkscape:transform-center-x="-0.32967343"
+       inkscape:transform-center-y="-4.3299513"
+       transform="matrix(0.15118108,0,0,0.16763095,36.991419,34.642739)" />
   </g>
 </svg>

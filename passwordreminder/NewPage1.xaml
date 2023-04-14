@@ -58,7 +58,7 @@
                 />
 
             <Label
-                Text="URL"
+                Text="Aplicacion"
                 Margin="10,5,10,5"
                 TextColor="Black"
                 IsEnabled="False"

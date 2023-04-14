@@ -12,7 +12,7 @@ using CommunityToolkit.Maui.Alerts;
 namespace passwordreminder;
 
 public partial class MainPage : ContentPage
-{
+{/* Paguina principal de la aplicacion */
 	int count = 0;
 
     string json_file = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Passwords.json");//"P:\\passwordreminder\\passwordreminder\\Passwords.json";
@@ -21,6 +21,7 @@ public partial class MainPage : ContentPage
 
 	public MainPage()
 	{
+        /*Muestra y genera la lista de contraseñas en caso de que no este hecha*/
         InitializeComponent();
 
         list_of_passwords = new List<password_gui>();
@@ -44,7 +45,7 @@ public partial class MainPage : ContentPage
     }
 
 	private async void Add_New_Password(object sender, EventArgs e)
-	{
+	{/* Agrega una nueva contraseña, regenera la lista de contraseñas y la agrega la archivo */
 
         await Show_popup();
         gen_Pass_List();
@@ -53,7 +54,7 @@ public partial class MainPage : ContentPage
 	}
 
     private async void Copy_Clipboard(object sender, EventArgs e)
-    {
+    {/* Mueve la contraseña al portapapeles */
         Button sender_B = (Button)sender;
         string ID = sender_B.ClassId.Substring(1);
         password_gui del = null;
@@ -84,7 +85,7 @@ public partial class MainPage : ContentPage
     }
 
     private async Task Show_popup() 
-    {
+    {/* Muestra el popup para colocar los datos de la contraseña*/
 
         var Width = this.Width;
         var height = this.Height;
@@ -103,7 +104,7 @@ public partial class MainPage : ContentPage
     }
 
     private async Task Show_popup(password_gui update)
-    {
+    {/* Muestra el popup para cambiar los datos de la contraseña*/
         var Width = this.Width;
         var height = this.Height;
         double[] variable = { Width, height };
@@ -121,7 +122,7 @@ public partial class MainPage : ContentPage
     }
 
     private void CReadUD()
-	{
+	{/* Lee los datos de las contraseñas en el documento de guardado */
         
 
         string json_text = File.ReadAllText(json_file);
@@ -136,13 +137,13 @@ public partial class MainPage : ContentPage
     }
 
     private void CreateRUD()
-    {
+    {/* Crea los datos de las contraseñas en el documento de guardado */
         string json = JsonSerializer.Serialize(list_of_passwords);
         File.WriteAllText(json_file, json);
     }
 
     private void CRUDelete(object sender, EventArgs e)
-    {
+    {/* Borra la contraseña en el archivo de guardado */
         Button sender_B = (Button)sender;
         string ID =  sender_B.ClassId.Substring(1);
         password_gui del = null;
@@ -165,7 +166,7 @@ public partial class MainPage : ContentPage
     }
 
     private async void CRUpdateD(object sender, EventArgs e)
-    {
+    {/* Actualiza los datos en el archivo de guardado */
         Button sender_B = (Button)sender;
         string ID = sender_B.ClassId.Substring(1);
         password_gui del = null;
@@ -186,7 +187,7 @@ public partial class MainPage : ContentPage
     }
 
     private void gen_Pass_List()
-    {
+    {/* Genera la lista de contraseñas */
         VerticalStackLayout lista_pass = this.FindByName<VerticalStackLayout>("passwords");
         lista_pass.Children.Clear();
         password_pages.Clear();
@@ -207,7 +208,7 @@ public partial class MainPage : ContentPage
     }
 
     private void Last_Button()
-    {
+    {/* Genera el boton al final de la lista de contraseñas para agregar una nueva */
         VerticalStackLayout lista_pass = this.FindByName<VerticalStackLayout>("passwords");
         Button new_pass = new Button();
         new_pass.Text = "+ Agregar nueva contraseña";
@@ -235,7 +236,7 @@ public class password_gui
     public password_gui() { }
 
     public password_gui(string id, string usuario, string password , string url, string fecha,bool is_gened)
-    {
+    {/* Constructor donde se pasanlos datos de una contraseña */
         this.id = id;
         this.usuario = usuario;
         this.url = url;
@@ -249,7 +250,7 @@ public class password_gui
     }
 
     private string GetClave()
-    {
+    {/* Obtiene la clave de encriptacion */
         using (var sha256 = SHA256.Create())
         {
             byte[] hash = sha256.ComputeHash(Encoding.UTF8.GetBytes(this.Fecha));
@@ -258,7 +259,7 @@ public class password_gui
     }
 
     private string Encriptar(string mensaje)
-    {
+    {/* Encrit¡pta la contraseña */
         Aes aes = Aes.Create();
         aes.Key = Encoding.UTF8.GetBytes(GetClave());
         aes.IV = new byte[16];
@@ -277,7 +278,7 @@ public class password_gui
     }
 
     public string Desencriptar()
-    {
+    {/* desencripta la contraseña */
 
         byte[] textoEncriptadoBytes = Convert.FromBase64String(this.password);
 
