@@ -1,18 +1,64 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="passwordreminder.MainPage">
+             x:Class="passwordreminder.MainPage"
+             Title="PassMe">
+
+    <Shell.TitleView>
+        <SearchBar Placeholder="Buscar" TextColor="Black" BackgroundColor="White" Margin="5" TextChanged="search_pass_list"/>
+    </Shell.TitleView>
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Importar" Clicked="import_button" Order="Primary" />
+        <ToolbarItem Text="Exportar" Clicked="export_button" Order="Primary"/>
+        
+
+    </ContentPage.ToolbarItems>
+
     
-    <ScrollView
+
+    <Grid RowDefinitions="65,*" BackgroundColor="White">
+
+        <Grid ColumnDefinitions="*,65">
+            <Button 
+                Text="+ Agregar nueva contraseña"
+                BorderColor="#0000FF"
+                BorderWidth="3"
+                BackgroundColor="#d4fafc"
+                Margin="15,5"
+                TextColor="#0000FF"
+                Clicked="Add_New_Password"
+                FontAttributes="Bold"
+                />
+
+            <Button
+                Grid.Column="2"
+                Text="C"
+                BackgroundColor="#d4fafc"
+                Margin="0,5,5,5"
+                BorderColor="#0000FF"
+                BorderWidth="3"
+                TextColor="#0000FF"
+                FontAttributes="Bold"
+                x:Name="ButtonConnect"
+                Clicked="ConnectTo"
+                />
+        </Grid>
+        
+        
+        <ScrollView
         HorizontalOptions="FillAndExpand"
         Background="white"
+            Grid.Row="1"
         >
-        <VerticalStackLayout
+            <VerticalStackLayout
             x:Name="passwords"
             >
-            
-        </VerticalStackLayout>
 
-    </ScrollView>
+            </VerticalStackLayout>
+
+        </ScrollView>
+    </Grid>
+    
 
 </ContentPage>

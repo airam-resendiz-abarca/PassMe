@@ -40,6 +40,7 @@
                 <CheckBox
                     x:Name="Create"
                     CheckedChanged="Create_CheckedChanged"
+                    Color="Aqua"
                     />
 
 
@@ -73,7 +74,17 @@
             Orientation="Horizontal"
             HorizontalOptions="FillAndExpand"
             >
-            <Button
+                <Button
+                Text="Cancelar"
+                Clicked="Cancel_Clicked"
+                HorizontalOptions="FillAndExpand"
+                BackgroundColor="#FF0000"
+                TextColor="#FFFFFF"
+                Margin="10,15,10,15"
+                >
+
+                </Button>
+                <Button
                 Text="Aceptar"
                 Clicked="OK_Clicked"
                 HorizontalOptions="FillAndExpand"
@@ -84,16 +95,7 @@
                 
                 
             </Button>
-            <Button
-                Text="Cancelar"
-                Clicked="Cancel_Clicked"
-                HorizontalOptions="FillAndExpand"
-                BackgroundColor="#FF0000"
-                TextColor="#FFFFFF"
-                Margin="10,15,10,15"
-                >
-
-            </Button>
+           
         </StackLayout>
     </VerticalStackLayout>
     </ScrollView>

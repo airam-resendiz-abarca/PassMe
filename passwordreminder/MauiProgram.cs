@@ -1,5 +1,9 @@
 ﻿using Microsoft.Extensions.Logging;
+#if ANDROID
+using passwordreminder.Platforms.Android;
+#endif
 using CommunityToolkit.Maui;
+
 
 namespace passwordreminder;
 
@@ -17,6 +21,11 @@ public static class MauiProgram
 				fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
 			});
 
-		return builder.Build();
+#if ANDROID
+						
+            builder.Services.AddSingleton<IBluetoothService, BluetoothService>();
+#endif
+
+        return builder.Build();
 	}
 }
